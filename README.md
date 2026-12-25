@@ -1,4 +1,4 @@
-# Tankothek Crypto Daily – 24. Dezember 2026
+# Tankothek Crypto Daily – 25. Dezember 2026
 
 Daily high-quality, non-political crypto reply opportunities for @Tankothek.
 
@@ -6,22 +6,22 @@ Daily high-quality, non-political crypto reply opportunities for @Tankothek.
 
 ## #1 BEST POST
 
-**ACCOUNT:** Lookonchain @lookonchain  
-**POST LINK:** https://x.com/lookonchain/status/2136106637203222925  
-**POST AGE:** ~1–2 Stunden  
-**ENGAGEMENT:** ~77 likes, 19 replies, 3 reposts, ~28k views  
+**ACCOUNT:** Cointelegraph @Cointelegraph  
+**POST LINK:** https://x.com/Cointelegraph/status/2136446390372913542  
+**POST AGE:** ~3–4 Stunden  
+**ENGAGEMENT:** ~345 likes, 47 replies, 63 reposts, ~55k views  
 
 **WHAT THE POST IS ABOUT:**  
-Smart Trader 58bro.eth hat heute 2.000 ETH (ca. 3,11 Mio. USD) von Binance abgehoben. Der Account hat auf Hyperliquid über 41 Mio. USD Profit mit einer Win-Rate von über 90 % erzielt.
+Coinbase hat bestätigt, dass ein Platform-Exploit am Weihnachtstag zum Diebstahl von Unternehmensgeldern geführt hat. Der Bug ist gepatcht, Kundengelder sind nicht betroffen.
 
 **WHY IT IS WORTH COMMENTING:**  
-Frischer On-Chain-Post von einem etablierten Tracker. Die Zahlen sind nachvollziehbar und der Trader ist bekannt. Moderate Reply-Zahl, gute Chance für einen nüchternen Kommentar zu Risk-Management oder dem Unterschied zwischen Perps-Profiten und Spot-Positionierung.
+Frischer, bestätigter Security-Vorfall bei einem der größten US-Exchanges. Moderate Reply-Zahl, gute Chance für einen nüchternen Kommentar zu CEX-Risiken, der Unterscheidung zwischen Corporate- und Kundengeldern sowie den praktischen Lektionen für Nutzer.
 
 **SUGGESTED ENGLISH REPLY:**  
-90% win rate and $41M on Hyperliquid is rare enough that the withdrawal itself is worth watching. Most of these high-win-rate accounts eventually hit a stretch where the size of the remaining risk matters more than the historical edge.
+User funds staying untouched is the important part, but a deposit-processing bug that could move that much corporate cash still shows how thin the margin is between a normal day and a visible incident. The usual pattern is that these get fixed quietly until the on-chain numbers make the size hard to downplay.
 
 **GERMAN CHECK VERSION:**  
-90 % Win-Rate und 41 Mio. auf Hyperliquid sind selten genug, dass der Withdrawal selbst beobachtenswert ist. Bei den meisten dieser High-Win-Rate-Accounts kommt irgendwann eine Phase, in der die Größe des verbleibenden Risikos wichtiger wird als der historische Edge.
+Dass Kundengelder unberührt bleiben, ist der wichtige Teil, aber ein Deposit-Bug, der so viel Unternehmenscash bewegen konnte, zeigt immer noch, wie dünn die Grenze zwischen einem normalen Tag und einem sichtbaren Vorfall ist. Das übliche Muster ist, dass so etwas leise gefixt wird, bis die On-Chain-Zahlen die Größe schwer relativieren.
 
 **OPPORTUNITY SCORE:** 9/10  
 **ACTION:** COMMENT
@@ -30,22 +30,22 @@ Frischer On-Chain-Post von einem etablierten Tracker. Die Zahlen sind nachvollzi
 
 ## #2
 
-**ACCOUNT:** Solana @solana  
-**POST LINK:** https://x.com/solana/status/2136040509886132289  
+**ACCOUNT:** Cointelegraph @Cointelegraph  
+**POST LINK:** https://x.com/Cointelegraph/status/2136409325933338677  
 **POST AGE:** ~5–6 Stunden  
-**ENGAGEMENT:** ~570 likes, 85 replies, 92 reposts, ~63k views  
+**ENGAGEMENT:** ~166 likes, 42 replies, 29 reposts, ~38k views  
 
 **WHAT THE POST IS ABOUT:**  
-Real Estate Investing ist jetzt live auf Solana über GetStake. Die Plattform hat über 2 Mio. Nutzer in 170 Ländern; das erste tokenisierte Asset sind US-Healthcare-Immobilien (ab 500 USD).
+SBI und Startale bringen den Yen-gestützten Stablecoin JPYSC am 6. Januar auf Ethereum und ermöglichen damit Transfers an externe Wallets.
 
 **WHY IT IS WORTH COMMENTING:**  
-Offizieller Solana-Post zu konkretem RWA-Fortschritt. Healthcare-Immobilien sind ein greifbares Asset, nicht nur weiteres Token-Marketing. Noch genügend Platz für sachliche Antworten zur praktischen Liquidität und zu den Unterschieden zwischen tokenisiertem Eigentum und klassischem Investieren.
+Konkreter Fortschritt bei einem regulierten Yen-Stablecoin auf einer öffentlichen Chain. Kein reines Hype-Thema, sondern praktisches On-Chain-Fiat mit Transfer-Fähigkeit. Gute Möglichkeit, die Unterschiede zwischen bankinternen und öffentlich übertragbaren Stablecoins anzusprechen.
 
 **SUGGESTED ENGLISH REPLY:**  
-Tokenizing existing healthcare properties and opening them from $500 is a clearer use case than most RWA announcements. The part that usually lags is secondary liquidity once the initial buyers want to exit without waiting for the underlying lease cycle.
+Opening JPYSC to external wallets on Ethereum is the part that actually changes the use case. Until now most of these bank-issued tokens stayed inside the issuer’s own rails; once they can move freely the next question is how much real payment or DeFi volume follows versus just sitting as another idle stable.
 
 **GERMAN CHECK VERSION:**  
-Bestehende Healthcare-Immobilien zu tokenisieren und ab 500 Dollar zu öffnen ist ein klarerer Use Case als die meisten RWA-Ankündigungen. Der Teil, der meist hinterherhinkt, ist die sekundäre Liquidität, sobald die ersten Käufer aussteigen wollen, ohne auf den zugrunde liegenden Lease-Zyklus zu warten.
+JPYSC für externe Wallets auf Ethereum zu öffnen ist der Teil, der den Use Case wirklich verändert. Bisher blieben die meisten dieser bankausgegebenen Tokens innerhalb der eigenen Rails des Emittenten; sobald sie frei beweglich sind, ist die nächste Frage, wie viel echtes Payment- oder DeFi-Volumen folgt versus nur als weiterer Idle-Stable herumliegt.
 
 **OPPORTUNITY SCORE:** 8.5/10  
 **ACTION:** COMMENT
@@ -54,22 +54,22 @@ Bestehende Healthcare-Immobilien zu tokenisieren und ab 500 Dollar zu öffnen is
 
 ## #3
 
-**ACCOUNT:** Eleanor Terrett @EleanorTerrett  
-**POST LINK:** https://x.com/EleanorTerrett/status/2136101678445187558  
-**POST AGE:** ~1,5–2 Stunden  
-**ENGAGEMENT:** ~342 likes, 14 replies, 62 reposts, ~16k views  
+**ACCOUNT:** The Wolf Of All Streets @scottmelker  
+**POST LINK:** https://x.com/scottmelker/status/2136013562313347443  
+**POST AGE:** ~20 Stunden  
+**ENGAGEMENT:** ~180 likes, 13 replies, 12 reposts, ~31k views  
 
 **WHAT THE POST IS ABOUT:**  
-Der GENIUS Act tritt in 25 Tagen in Kraft. Wichtige Regeln sind noch im Fluss: Das Treasury hat die Bedingungen für die staatliche Aufsicht von Stablecoin-Emittenten festgelegt, Fed und NCUA haben ihre finalen Regeln noch nicht veröffentlicht, und die OCC überdenkt bereits eine eigene Vorschrift.
+Russlands größte Bank Sberbank hat Live-Trading für Bitcoin und Ethereum in ihrer Banking-App gestartet. Kunden können BTC und ETH gegen Rubel kaufen und verkaufen (nach Wissenstest), USDT-Support ist für Anfang 2027 geplant.
 
 **WHY IT IS WORTH COMMENTING:**  
-Direkte, aktuelle Stablecoin-Regulierung mit unmittelbarer Branchenrelevanz (erlaubte Ausnahme). Frisch, moderate Replies und von einer etablierten Crypto-Journalistin. Gut geeignet, um die praktische Lücke zwischen verabschiedetem Gesetz und noch offenen Regeldetails anzusprechen.
+Echte institutionelle Adoption durch eine große Bank in einem großen Markt. Noch relevant und aktiv. Ermöglicht einen differenzierten Kommentar zu reguliertem Zugang versus Self-Custody und den praktischen Limits (kein externer Withdrawal bisher).
 
 **SUGGESTED ENGLISH REPLY:**  
-The statute is set, but the remaining gaps on the Fed, NCUA and the OCC’s own backstop requirement mean issuers still don’t have a complete operating manual. Most of the real decisions will show up in how those open pieces get filled over the next few weeks.
+A major bank turning on BTC and ETH for 100+ million customers is real distribution, even with the knowledge test and the money staying inside the app for now. The interesting part will be how many people actually use it once the novelty fades versus treating it as another savings product the bank offers.
 
 **GERMAN CHECK VERSION:**  
-Das Gesetz steht, aber die offenen Stellen bei Fed, NCUA und der eigenen Backstop-Anforderung der OCC bedeuten, dass Emittenten noch kein vollständiges Operating Manual haben. Die meisten echten Entscheidungen werden sich darin zeigen, wie diese offenen Teile in den nächsten Wochen gefüllt werden.
+Eine große Bank, die BTC und ETH für über 100 Millionen Kunden anschaltet, ist echte Distribution, selbst mit Wissenstest und dem Geld, das vorerst in der App bleibt. Interessant wird, wie viele Leute es wirklich nutzen, wenn der Neuheitseffekt nachlässt, versus es als weiteres Sparprodukt der Bank zu behandeln.
 
 **OPPORTUNITY SCORE:** 8/10  
 **ACTION:** COMMENT
@@ -78,22 +78,22 @@ Das Gesetz steht, aber die offenen Stellen bei Fed, NCUA und der eigenen Backsto
 
 ## #4
 
-**ACCOUNT:** Whale Alert @whale_alert  
-**POST LINK:** https://x.com/whale_alert/status/2136103972574310447  
-**POST AGE:** ~1–2 Stunden  
-**ENGAGEMENT:** ~110 likes, 6 replies, 10 reposts, ~39k views  
+**ACCOUNT:** The DeFi Investor 🔎 @TheDeFinvestor  
+**POST LINK:** https://x.com/TheDeFinvestor/status/2136114456589427039  
+**POST AGE:** ~20 Stunden  
+**ENGAGEMENT:** ~77 likes, 7 replies, 6 reposts, ~6.8k views  
 
 **WHAT THE POST IS ABOUT:**  
-250 Millionen USDC (ca. 250 Mio. USD) wurden heute bei der USDC Treasury gemintet.
+Zusammenfassung aktueller DeFi-Entwicklungen: Hyperliquid aktiviert Post-Quantum-Signaturen auf Testnet, xStocks bringt Private Equity on-chain, Circle investiert 100 Mio. in Variational, BlackRock + Coinbase tokenisierte ETFs auf Base, EigenLayer in Maintenance, Aave Bank-Transfers, Pendle null Fees für Looping u.a.
 
 **WHY IT IS WORTH COMMENTING:**  
-Klassischer, frischer Stablecoin-Supply-Post. Geringe Reply-Zahl und klarer, überprüfbarer Fakt. Ermöglicht einen kurzen, nüchternen Kommentar zur Bedeutung von Mint-Aktivität im aktuellen Marktumfeld, ohne in reine Preis-Spekulation abzurutschen.
+Dichter, faktischer DeFi-Roundup von einem etablierten Account. Mehrere konkrete, überprüfbare Updates (nicht nur Hype). Geringe Reply-Zahl, gut geeignet für einen Kommentar zu einem der Punkte, z.B. der Verschiebung von EigenLayer oder dem Tokenisierungs-Fortschritt auf Base.
 
 **SUGGESTED ENGLISH REPLY:**  
-Another large USDC mint on a quiet day. These usually show up ahead of either bigger on-chain activity or just more inventory sitting ready for the next demand spike.
+The Base tokenized ETF piece and EigenLayer going into maintenance mode in the same list show how uneven the build-out still is. Some infrastructure is getting real institutional products while other formerly hyped layers are quietly shifting focus.
 
 **GERMAN CHECK VERSION:**  
-Wieder ein großer USDC-Mint an einem ruhigen Tag. Die tauchen meist auf, bevor entweder größere On-Chain-Aktivität kommt oder einfach mehr Inventory bereitliegt für den nächsten Demand-Spike.
+Das Base-tokenisierte ETF-Stück und EigenLayer im Maintenance-Modus in derselben Liste zeigen, wie ungleichmäßig der Aufbau immer noch ist. Einige Infrastruktur bekommt echte institutionelle Produkte, während andere früher gehypte Layer stillschweigend den Fokus verlagern.
 
 **OPPORTUNITY SCORE:** 7.5/10  
 **ACTION:** COMMENT
@@ -102,13 +102,13 @@ Wieder ein großer USDC-Mint an einem ruhigen Tag. Die tauchen meist auf, bevor 
 
 ## FINAL RANKING
 
-1. Lookonchain – 58bro.eth ETH Withdrawal + Hyperliquid Track Record  
-2. Solana – Tokenized Healthcare Real Estate on Solana  
-3. Eleanor Terrett – GENIUS Act Rules Still in Flux  
-4. Whale Alert – 250M USDC Mint  
+1. Cointelegraph – Coinbase Christmas Day Corporate Funds Exploit  
+2. Cointelegraph – JPYSC Yen Stablecoin on Ethereum with External Transfers  
+3. The Wolf Of All Streets – Sberbank Launches BTC/ETH Trading in Banking App  
+4. The DeFi Investor – DeFi Developments Roundup (Hyperliquid PQ, Base ETFs, etc.)  
 
-**COMMENT FIRST:** Lookonchain + 58bro.eth ETH withdrawal / Hyperliquid profits
+**COMMENT FIRST:** Cointelegraph + Coinbase Christmas exploit / corporate funds theft
 
 ---
 
-*Generated on 2026-12-24. Quality over quantity. Non-political crypto only. 4 strong opportunities found.*
+*Generated on 2026-12-25. Quality over quantity. Non-political crypto only. 4 strong opportunities found.*
